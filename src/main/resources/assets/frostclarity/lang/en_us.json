@@ -1,0 +1,14 @@
+{
+  "frostclarity.command.status": "Frost Clarity — Overlay opacity: %s%%, Freeze HUD: %s (offset: %s, %s).",
+  "frostclarity.command.opacity.set": "Frost overlay opacity set to %s%%.",
+  "frostclarity.command.hud.enabled": "Freeze HUD indicator enabled.",
+  "frostclarity.command.hud.disabled": "Freeze HUD indicator disabled.",
+  "frostclarity.command.reload.success": "Frost Clarity configuration reloaded (opacity: %s%%, HUD: %s).",
+  "frostclarity.command.reset.success": "Frost Clarity configuration reset to defaults (opacity: %s%%, HUD: %s).",
+  "frostclarity.command.save.warning": "Setting applied in memory, but failed to save frostclarity.json. Check logs for details.",
+  "frostclarity.command.state.on": "ON",
+  "frostclarity.command.state.off": "OFF",
+  "frostclarity.hud.percent": "Freeze %s%%",
+  "frostclarity.hud.time_to_damage": "%ss",
+  "frostclarity.hud.damaging": "FREEZING"
+}

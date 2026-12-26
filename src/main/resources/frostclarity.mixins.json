@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.epsilonzerolabs.frostclarity.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "FrostOverlayMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

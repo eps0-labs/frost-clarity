@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "frostclarity",
+  "version": "${version}",
+  "name": "Frost Clarity",
+  "description": "Configures powder-snow frost overlay opacity and displays a compact freeze progress HUD indicator.",
+  "authors": [
+    "EpsilonZero Labs"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.epsilonzerolabs.frostclarity.FrostClarityClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "frostclarity.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
